@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-link {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px;
+  display: inline-block;
+}
+
+.nav-link:hover {
+  color: #d12f2f;
+}
+
+.dropdown-mega {
+  position: relative;
+}
+
+.mega-menu {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  background: #fff;
+  width: 100vw;
+  display: none;
+  padding: 30px 0;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  z-index: 999;
+}
+
+.dropdown-mega:hover .mega-menu {
+  display: block;
+}
+
+.mega-menu h6 {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.mega-menu ul {
+  padding: 0;
+  margin: 0;
+}
+
+.mega-menu ul li {
+  margin-bottom: 6px;
+  list-style: none;
+}
+
+.mega-menu ul li a {
+  color: #000;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.mega-menu ul li a:hover {
+  text-decoration: underline;
+}
